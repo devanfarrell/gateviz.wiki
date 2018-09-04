@@ -14,6 +14,10 @@ Short term TODO:
 2. Implement the evaluate action
 The evaluate action is going to take the values from the inputs reducer and put them in the circuit inputs and then evaluate the circuit. Should be held in the circuit reducer.
 
+[x] plumbing complete
+
+[] circuit should rerender automatically. Probably need to figure out a hopefully non-hacky immutable object.
+
 3. Hierarchical circuit display
 The render engine should take the breadcrumbs from the store and then select which portion of the circuit to display.
 
