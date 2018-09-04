@@ -4,6 +4,7 @@ Short term TODO:
 
 1. Restructure the change inputs action
 The input values should be held in the redux store outside of the raw circuit data. This is necessary to allow the visualization of the circuit to remain the same in the event of a reload (e.g. when an internal circuit is clicked)
+ The inputs also need to be self-aware of the number of inputs available
 
 2. Implement the evaluate action
 The evaluate action is going to take the values from the inputs reducer and put them in the circuit inputs and then evaluate the circuit. Should be held in the circuit reducer.
