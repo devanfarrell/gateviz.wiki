@@ -16,7 +16,7 @@ The evaluate action is going to take the values from the inputs reducer and put 
 
 - [x] plumbing complete
 
-- [ ] circuit should rerender automatically. Probably need to figure out a hopefully non-hacky immutable object.
+- [x] circuit should rerender automatically.
 
 3. Hierarchical circuit display
 The render engine should take the breadcrumbs from the store and then select which portion of the circuit to display.
