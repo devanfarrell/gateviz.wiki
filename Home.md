@@ -4,19 +4,19 @@ Short term TODO:
 
 1. Restructure the change inputs action
 
-[x] The input values should be held in the redux store outside of the raw circuit data. This is necessary to allow the visualization of the circuit to remain the same in the event of a reload (e.g. when an internal circuit is clicked)
+- [x] The input values should be held in the redux store outside of the raw circuit data. This is necessary to allow the visualization of the circuit to remain the same in the event of a reload (e.g. when an internal circuit is clicked)
 
-[x] *Hardcoded* The inputs also need to be self-aware of the number of inputs available
+- [x] *Hardcoded* The inputs also need to be self-aware of the number of inputs available
  The current inputs should be displayed
 
-[] When there is a difference between the current input and what is in the input box the button should change color
+- [ ] When there is a difference between the current input and what is in the input box the button should change color
 
 2. Implement the evaluate action
 The evaluate action is going to take the values from the inputs reducer and put them in the circuit inputs and then evaluate the circuit. Should be held in the circuit reducer.
 
-[x] plumbing complete
+- [x] plumbing complete
 
-[] circuit should rerender automatically. Probably need to figure out a hopefully non-hacky immutable object.
+- [ ] circuit should rerender automatically. Probably need to figure out a hopefully non-hacky immutable object.
 
 3. Hierarchical circuit display
 The render engine should take the breadcrumbs from the store and then select which portion of the circuit to display.
