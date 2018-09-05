@@ -8,21 +8,24 @@ Short term TODO:
 
 - [x] *Hardcoded* The inputs also need to be self-aware of the number of inputs available
  The current inputs should be displayed
-
 - [ ] When there is a difference between the current input and what is in the input box the button should change color
 
 2. Implement the evaluate action
 The evaluate action is going to take the values from the inputs reducer and put them in the circuit inputs and then evaluate the circuit. Should be held in the circuit reducer.
 
 - [x] plumbing complete
-
 - [x] circuit should rerender automatically.
 
 3. Hierarchical circuit display
 The render engine should take the breadcrumbs from the store and then select which portion of the circuit to display.
+- [x] Breadcrumbs should expand and shink on component and breadcrumb click respectively
+- [ ] Circuit should display appropriate level based on breadcrumbs
 
 4. Display wiring
 The display should show colored connections between connectors, gates, and internal circuits.
+- [ ] displays wiring
+- [ ] displays colored wiring based on outputs result
+- [ ] wiring path breakpoint definable in database and peeled off in build engine
 
 5. Server-side circuit building
 Circuit files should only contain top-level logic in the filing and future database
