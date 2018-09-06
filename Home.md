@@ -19,7 +19,7 @@ The evaluate action is going to take the values from the inputs reducer and put 
 3. Hierarchical circuit display
 The render engine should take the breadcrumbs from the store and then select which portion of the circuit to display.
 - [x] Breadcrumbs should expand and shink on component and breadcrumb click respectively
-- [ ] Circuit should display appropriate level based on breadcrumbs
+- [x] Circuit should display appropriate level based on breadcrumbs
 
 4. Display wiring
 The display should show colored connections between connectors, gates, and internal circuits.
