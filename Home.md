@@ -1,18 +1,18 @@
 Welcome to the gateviz wiki!
 
 1. Refactor inputs
-- [ ] Create a side panel for interacting with the inputs rather than having them in a footer
-- [ ] Switch to toggles for single input circuits
+- [x] Create a side panel for interacting with the inputs rather than having them in a footer
+- [x] Switch to toggles for single input circuits
 - [ ] Clicking on the input on the top level should toggle the input
-- [ ] Feature auto-evaluate functionality with a checkbox
+- [x] Feature auto-evaluate functionality with a checkbox
 - [ ] Circuits with latches should not have the option to auto evaluate
 - [ ] Input busses should be a textbox input
 
 2. Rework breadcrumbs
-- [ ] move them out of the footer (to the navbar?) A footer just for breadcrumbs is a little much.
+- [x] move them out of the footer (to the navbar?) A footer just for breadcrumbs is a little much.
 
 3. Labels
-- [ ] Add labels to the circuit canvas
+- [x] Add labels to the circuit canvas
 
 4. Do database things
 - [ ] A individual flat circuit table
