@@ -6,7 +6,7 @@ Welcome to the gateviz wiki!
 - [ ] Clicking on the input on the top level should toggle the input
 - [x] Feature auto-evaluate functionality with a checkbox
 - [ ] Circuits with latches should not have the option to auto evaluate
-- [ ] Input busses should be a textbox input
+- [x] Input busses should be a textbox input
 
 2. Rework breadcrumbs
 - [x] move them out of the footer (to the navbar?) A footer just for breadcrumbs is a little much.
