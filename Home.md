@@ -28,3 +28,6 @@ A documentation tab that gives an explanation of a circuit and ideally even a tr
 7. Circuit edits
 Make a circuit editing tool that allows users to create new circuits with a nice interface. You should be able to search other circuits and drag them onto your editing window.
  7.1 Make a game for the tutorial?
+
+8. Database notes
+A new node is created every edit to a circuit. Dependancies have to be updated manually like node modules. All changes are assumed to be breaking changes unless I'm able to build in some way to test for input output changes.
